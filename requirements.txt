@@ -1,0 +1,10 @@
+requests
+pandas
+numpy
+scikit-learn
+faiss-cpu
+chromadb
+openai
+PyYAML
+pytest
+notebook

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+
+# VSCode
+.vscode/
+
+# Data
+data/raw/
+data/processed/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
